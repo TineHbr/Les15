@@ -1,0 +1,67 @@
+body{
+    background-color: aquamarine;
+    margin-left: 30px;
+    margin-right: 30px;
+    text-align: center;
+}
+header{
+    background-color: pink;
+    padding: 5px;
+}
+main{
+    background-color: rgb(231, 231, 125);
+    padding: 5px;
+}
+
+p img{
+    display: block;
+    margin: 20px auto;
+}
+
+footer{
+    background-color: rgb(235, 112, 235);
+    padding: 5px;
+}
+
+ul a{
+    text-decoration: none;
+}
+li{
+    color:blue;
+    display: inline-block;
+}
+li a:hover{
+    color:black;
+    background-color: blueviolet;
+}
+#copyright{
+    color: darkblue;
+    font-style: italic;
+}
+table{
+    background-color:rgb(231, 231, 125);
+    width: 100%;
+}
+
+td{
+    padding: 10px 5px;
+}
+
+input[type="text"], input[type="email"], textarea, button{
+    display: block;
+    width: 100%;
+    margin: 15px 10px;
+    background-color: rgb(231, 231, 125);
+    border-style: dashed;
+}
+
+input, textarea, button{
+    border: 1px dashed black;
+    padding: 5px;
+    box-sizing: border-box;
+}
+
+button:active{
+    background-color: hotpink;
+    color: blueviolet;
+}
